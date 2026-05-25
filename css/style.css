@@ -153,3 +153,12 @@ footer {
         height: 250px;
     }
 }
+
+.album-img {
+    width: 100%;
+    max-width: 260px;
+    height: 260px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px auto;
+}

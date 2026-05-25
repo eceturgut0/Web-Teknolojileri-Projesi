@@ -108,36 +108,36 @@
             <h2>Müzik</h2>
             <p class="text-muted">Albümden şarkı görmek için butona tıklayın.</p>
                <div class="row mt-4">
-        <article class="col-md-3 mb-4 text-center">
+        <article class="col-12 col-sm-6 col-md-3 mb-4 text-center">
 
-                <img src="img/strange-trails.jpeg" class="img-fluid mb-2">
+                <img src="img/strange-trails.jpeg" class="img-fluid mb-2 album-img">
                
             <button class="btn btn-primary" onclick="sarkiGetir('strange trails lord huron')">
             Strange Trails</button>
             
         </article>
 
-        <article class="col-md-3 mb-4 text-center">
+        <article class="col-12 col-sm-6 col-md-3 mb-4 text-center">
 
-                <img src="img/mayhem.jpeg" class="img-fluid mb-2">
+                <img src="img/mayhem.jpeg" class="img-fluid mb-2 album-img">
                
             <button class="btn btn-primary" onclick="sarkiGetir('mayhem lady gaga')">
             Mayhem</button>
         
         </article>
 
-        <article class="col-md-3 mb-4 text-center">
+        <article class="col-12 col-sm-6 col-md-3 mb-4 text-center">
 
-            <img src="img/folklore.jpeg" class="img-fluid mb-2">
+            <img src="img/folklore.jpeg" class="img-fluid mb-2 album-img">
             
             <button class="btn btn-primary" onclick="sarkiGetir('folklore taylor swift')">
            Folklore</button>
         
         </article>
 
-        <article class="col-md-3 mb-4 text-center">
+        <article class="col-12 col-sm-6 col-md-3 mb-4 text-center">
 
-            <img src="img/brand-new-eyes.jpeg" class="img-fluid mb-2">
+            <img src="img/brand-new-eyes.jpeg" class="img-fluid mb-2 album-img">
            
             <button class="btn btn-primary" onclick="sarkiGetir('brand new eyes paramore')">
             Brand New Eyes</button>
