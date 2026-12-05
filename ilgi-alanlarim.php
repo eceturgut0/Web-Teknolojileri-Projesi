@@ -247,18 +247,17 @@
     
     <article class="col-md-4 mb-4">
         <div class="card h-100">
-        <img src="img/istanbul.jpeg" class="card-img-top">
+        <img src="img/avrupa-yakasi.jpeg" class="card-img-top">
         <div class="card-body">
 
-            <h3 class="h5">Ulan İstanbul</h3>
-            <p>Dolandırıcılık yaparak geçinen bir grup insanın hikâyesini anlatır. 
-               Karlos, Yaren, Derya, Kandemir, Bahadır ve Ferdi gibi karakterlerden oluşan bu ekip, İstanbul’da birlikte yaşayıp çeşitli planlar yaparak insanları dolandırmaya çalışır.
-               Ancak işler çoğu zaman planladıkları gibi gitmez ve kendilerini komik ve karmaşık durumların içinde bulurlar.
-               Zamanla ekip arasında güçlü bir dostluk bağı oluşur ve sadece para değil, birbirleri için de mücadele etmeye başlarlar. 
-               Dizi; suç, dostluk, aşk ve aile gibi temaları eğlenceli ve yer yer duygusal bir şekilde ele alır.
+            <h3 class="h5">Avrupa Yakası</h3>
+            <p>İstanbul'un Nişantaşı semtinde yaşayan Sütçüoğlu ailesinin ve bir moda dergisinde çalışanların hikâyesini anlatır. 
+            Sürekli birbiriyle didişen kardeşler Aslı ve Volkan, aileleri ve iş arkadaşlarıyla birlikte günlük hayatın içinde bitmek bilmeyen komik olayların içine düşer. 
+            Aşk ilişkileri, aile içi çatışmalar ve dergi ofisindeki entrikalar karakterlerin hayatını sürekli karmaşaya sürükler. Dizi, mizahi bir anlatımla İstanbul'un sosyete yaşamını,
+            gösteriş merakını ve aile ilişkilerini eğlenceli bir şekilde işler.
                 </p>
 
-            <a href="https://www.kanald.com.tr/ulan-istanbul/bolumler" target="_blank" class="btn btn-primary">
+            <a href="https://www.atv.com.tr/avrupa-yakasi/bolumler" target="_blank" class="btn btn-primary">
             İzle</a>
           </div>
         </div>
